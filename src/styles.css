@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{font-family:"Cormorant Garamond",Georgia,serif;color:#493a2a;background:#f8f3e9;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-width:320px;background:#f8f3e9}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit}
+a{color:inherit;text-decoration:none}
+.devanagari{font-family:"Noto Sans Devanagari",sans-serif}
+.top-garland{text-align:center;color:#b38a46;letter-spacing:9px;font-size:19px;padding:12px 0 4px;background:#f8f3e9}
+.nav-wrap{height:64px;max-width:1180px;margin:auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between}
+.brand,.footer-mark{font-size:27px;letter-spacing:2px;font-weight:600;color:#86652f}
+.brand span,.footer-mark span{color:#a64b48;font-size:18px}
+.nav-links{display:flex;gap:34px;font-size:17px;color:#77664f}
+.nav-links a:hover{color:#a47c39}
+.nav-share,.menu-toggle{border:1px solid #c5a66d;background:transparent;color:#82622f;padding:9px 15px;display:flex;align-items:center;gap:8px;cursor:pointer}
+.menu-toggle{display:none}
+.hero{min-height:680px;padding:32px 20px 64px;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at center,#fffdf8 0%,#f7efdf 70%,#f0e3cc 100%)}
+.hero:before,.hero:after{content:"";position:absolute;inset:18px;border:1px solid #c6a66c;pointer-events:none}
+.hero:after{inset:25px;border:1px solid rgba(174,137,73,.35)}
+.hero-frame{position:relative;z-index:1;text-align:center;width:min(780px,100%);padding:30px 20px}
+.ganesh{font-size:48px;color:#a77e3d;line-height:1.2}
+.blessing{font-size:17px;color:#8a6937;margin:5px 0 20px}
+.eyebrow{font-family:Arial,sans-serif;font-size:10px;letter-spacing:3px;color:#9a7a45}
+.hindi-intro{font-size:14px;color:#8d7655;margin:10px 0}
+.hero-divider{margin:22px auto;color:#b38b4a;max-width:240px;display:flex;align-items:center;gap:15px}
+.hero-divider:before,.hero-divider:after{content:"";height:1px;background:#c5a66d;flex:1}
+.invite-line{margin:16px 0 12px}
+.couple-names{display:flex;justify-content:center;align-items:center;gap:22px;margin:0;color:#72512a;font-size:clamp(56px,9vw,100px);font-weight:500;line-height:1.05}
+.couple-names span{font-family:"Great Vibes",cursive}
+.couple-names i{font-size:25px;color:#ad5d54;font-style:normal}
+.surname{font-size:13px;letter-spacing:8px;margin:5px 0 23px;color:#a27c40}
+.date-line{font-family:Arial,sans-serif;font-size:13px;letter-spacing:3px;color:#745b39}
+.date-line b{color:#ad5d54;padding:0 8px}
+.date-hindi{font-size:14px;color:#8c7452}
+.gold-button{border:0;background:linear-gradient(135deg,#a77c39,#d1b477,#a77c39);color:#fffdf7;padding:13px 25px;display:inline-flex;align-items:center;justify-content:center;gap:10px;letter-spacing:1px;font-family:Arial,sans-serif;font-size:12px;cursor:pointer;box-shadow:0 5px 15px #8d6a3228;transition:transform .2s,box-shadow .2s}
+.gold-button:hover{transform:translateY(-2px);box-shadow:0 8px 20px #8d6a3240}
+.hero .gold-button{margin-top:25px}
+.hero-bottom-note{font-family:Arial,sans-serif;font-size:9px;letter-spacing:2px;color:#aa8b5c;margin-top:30px}
+.hero-side{position:absolute;top:46%;font-size:70px;color:#c2a36a;opacity:.5}
+.hero-side.left{left:5%}.hero-side.right{right:5%;transform:scaleX(-1)}
+.section-pad{padding:90px 24px}
+.intro,.events-section,.gallery-section{text-align:center}
+.section-kicker{display:flex;justify-content:center;align-items:center;gap:10px;color:#a27d43;font-family:Arial,sans-serif;font-size:10px;letter-spacing:3px}
+.section-title{font-size:clamp(34px,5vw,49px);font-weight:500;color:#654b2d;margin:13px 0 4px}
+.subline{font-size:14px;color:#9a8059;margin:8px 0 38px}
+.couple-grid{max-width:850px;margin:0 auto;display:grid;grid-template-columns:1fr 90px 1fr;align-items:center;gap:25px}
+.person-card{padding:14px}
+.photo-placeholder{min-height:190px;border:1px solid #d6c29c;background:linear-gradient(145deg,#efe3ce,#fbf8ef 48%,#e9d9bd);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#a17e45;position:relative;overflow:hidden}
+.photo-placeholder:before,.photo-placeholder:after{content:"";position:absolute;width:110px;height:110px;border:1px solid #c5a66d;transform:rotate(45deg);opacity:.35}
+.photo-placeholder:after{width:80px;height:80px}
+.photo-tall{min-height:270px}
+.placeholder-ornament{font-size:48px;z-index:1}
+.placeholder-label,.photo-placeholder small{z-index:1;background:#f8f3e9c9;padding:3px 10px;font-size:14px}
+.photo-placeholder small{font-family:Arial,sans-serif;font-size:9px;letter-spacing:1px}
+.role{font-family:Arial,sans-serif;font-size:9px;letter-spacing:2px;color:#a17c41;margin:22px 0 2px}
+.person-card h3{font-family:"Great Vibes",cursive;font-size:43px;font-weight:400;color:#77552e;margin:0}
+.family-copy{font-size:17px;line-height:1.45;color:#78664d;margin:6px 0}
+.family-address{font-size:13px;color:#99876c}
+.ampersand{color:#b68b4c;font-size:40px;display:flex;flex-direction:column;align-items:center;gap:7px}
+.ampersand small{font:9px Arial,sans-serif;letter-spacing:2px}
+.blessing-card{max-width:600px;margin:55px auto 0;padding:32px 20px;border-top:1px solid #d4bd91;border-bottom:1px solid #d4bd91;position:relative}
+.blessing-flower{font-size:25px;color:#b58b4c}
+.blessing-card .eyebrow{margin:10px}
+.blessing-card h3{font-size:27px;font-weight:500;margin:5px;color:#77572e}
+.blessing-card .and{color:#ad8b50}
+.blessing-card .devanagari{color:#a08762;font-size:13px}
+.countdown-section{background:#6d5130;color:#fff8e9;padding:75px 20px;text-align:center;position:relative}
+.countdown-section:before{content:"";position:absolute;inset:12px;border:1px solid #bda16c;pointer-events:none}
+.countdown-inner{position:relative}
+.countdown-section .eyebrow{color:#e0c998}
+.countdown-section h2{font-size:clamp(34px,5vw,48px);font-weight:500;margin:12px 0 3px}
+.countdown-section .devanagari{color:#e4d4b5;font-size:14px}
+.countdown-grid{display:flex;justify-content:center;gap:14px;margin:30px auto}
+.count-box{width:92px;padding:15px 5px;border:1px solid #b89a61;background:#fffaf00d;display:flex;flex-direction:column}
+.count-box strong{font-size:38px;font-weight:500;color:#f3dba9}
+.count-box span{font:9px Arial,sans-serif;letter-spacing:2px;color:#e3d1ad;text-transform:uppercase}
+.count-date{display:flex;justify-content:center;align-items:center;gap:8px;color:#e6d6b8;font:12px Arial,sans-serif;letter-spacing:1px}
+.events-section{background:#fcf9f2}
+.event-date{display:flex;align-items:center;justify-content:center;gap:14px;color:#9a743d;margin:34px 0}
+.event-date>span{font-size:68px;line-height:1;border-right:1px solid #d3bd92;padding-right:15px}
+.event-date div{display:flex;flex-direction:column;text-align:left;gap:5px}
+.event-date b{letter-spacing:3px;font:12px Arial,sans-serif}
+.event-date small{letter-spacing:2px;font:10px Arial,sans-serif}
+.timeline{max-width:680px;margin:20px auto 35px;text-align:left;border-top:1px solid #e2d4b8}
+.event-item{display:grid;grid-template-columns:45px 105px 1fr 30px;align-items:center;gap:15px;padding:20px 12px;border-bottom:1px solid #e2d4b8}
+.event-icon{font-size:24px;color:#ad8547;text-align:center}
+.event-time{font:11px Arial,sans-serif;letter-spacing:1px;color:#a17a40}
+.event-detail h3{font-size:22px;font-weight:500;margin:0;color:#6c5232}
+.event-detail p{font-size:12px;color:#9c8665;margin:4px 0 0}
+.event-number{font:10px Arial,sans-serif;color:#c2a879}
+.outline-button{display:inline-flex;align-items:center;gap:9px;border:1px solid #b9985e;color:#8a6938;background:transparent;padding:12px 20px;cursor:pointer}
+.venue-section{padding:85px 20px;background:linear-gradient(120deg,#eee1c9,#f8f2e7 50%,#ead9b9);text-align:center}
+.venue-content{max-width:800px;margin:auto}
+.venue-card{max-width:520px;margin:30px auto 0;padding:38px 25px;background:#fffaf0;border:1px solid #c9ad78;box-shadow:0 15px 35px #72552a14;position:relative}
+.venue-emblem{font-size:35px;color:#a78042}
+.venue-card .eyebrow{margin:8px}
+.venue-card h3{font-size:42px;line-height:1.02;font-weight:500;color:#72532e;margin:12px}
+.venue-address{font-size:17px;line-height:1.5;color:#857052}
+.map-button{margin-top:12px}
+.gallery-grid{max-width:900px;margin:40px auto 15px;display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:180px 180px;gap:14px}
+.gallery-grid .photo-placeholder:first-child{grid-row:span 2}
+.gallery-grid .photo-placeholder{min-height:0}
+.gallery-note{font-size:14px;color:#9b8667;font-style:italic}
+.closing-section{text-align:center;padding:75px 20px;background:#f0e5d1}
+.closing-ornament{color:#b28a4c;font-size:28px}
+.closing-section .eyebrow{margin-top:18px}
+.closing-section h2{font-size:42px;font-weight:500;color:#72532e;margin:12px 0}
+.closing-section .devanagari{color:#967b55}
+.closing-section h3{font:48px "Great Vibes",cursive;color:#805d30;margin:24px 0 5px}
+.closing-section h3 span{font:20px Georgia;color:#b05d54}
+.closing-date{font:12px Arial,sans-serif;letter-spacing:4px;color:#9c7b48;margin:10px 0 25px}
+footer{text-align:center;padding:35px 15px;background:#59432c;color:#e9d8b6}
+.footer-mark{color:#f2dfb8}
+.footer-mark span{color:#e2a29a}
+footer p{margin:7px 0;font-size:17px}
+footer .devanagari{font-size:13px;color:#cbb68d}
+footer small{font:9px Arial,sans-serif;letter-spacing:2px;color:#c6b18a}
+.floating-share{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border:0;border-radius:50%;background:#87632f;color:white;display:grid;place-items:center;box-shadow:0 5px 20px #3e2a1c40;cursor:pointer;z-index:5}
+@media(max-width:700px){
+ .nav-wrap{padding:0 20px;height:58px}.nav-links{display:none;position:absolute;z-index:10;top:120px;left:15px;right:15px;padding:18px;background:#fffaf0;border:1px solid #d8c49b;box-shadow:0 8px 20px #4d35151a;flex-direction:column;gap:16px}.nav-links.nav-open{display:flex}.menu-toggle{display:flex;padding:7px}.nav-share{font-size:0;padding:9px}.nav-share svg{width:17px}
+ .hero{min-height:620px;padding:20px 16px 40px}.hero:before{inset:10px}.hero:after{inset:16px}.hero-frame{padding:25px 10px}.couple-names{gap:10px;font-size:clamp(47px,14vw,75px)}.couple-names i{font-size:18px}.hero-side{font-size:40px}.hero-side.left{left:1%}.hero-side.right{right:1%}.date-line{font-size:10px;letter-spacing:2px}
+ .section-pad{padding:65px 18px}.couple-grid{grid-template-columns:1fr;gap:8px;max-width:430px}.person-card{padding:8px 28px}.photo-tall{min-height:230px}.ampersand{font-size:28px;margin:4px}.ampersand small{display:none}.blessing-card{margin-top:35px}
+ .countdown-section{padding:60px 15px}.countdown-grid{gap:7px}.count-box{width:72px;padding:12px 2px}.count-box strong{font-size:30px}.count-box span{font-size:8px;letter-spacing:1px}
+ .event-item{grid-template-columns:30px 82px 1fr 22px;gap:8px;padding:16px 2px}.event-time{font-size:9px}.event-detail h3{font-size:19px}.event-number{font-size:9px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:160px 160px 160px;gap:9px}.gallery-grid .photo-placeholder:first-child{grid-row:span 2}.gallery-grid .photo-placeholder{font-size:12px}.venue-card{padding:30px 16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Wedding music control */
+.music-toggle{display:block;margin:14px auto 0;padding:10px 20px;border:1px solid #b89557;background:#fffaf0b8;color:#805f31;border-radius:30px;cursor:pointer;font:11px Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;transition:background .25s,color .25s,transform .25s}
+.music-toggle:hover{background:#b89557;color:#fff;transform:translateY(-1px)}
+.music-toggle:focus-visible{outline:2px solid #805f31;outline-offset:3px}
